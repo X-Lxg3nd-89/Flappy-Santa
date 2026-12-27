@@ -2,7 +2,7 @@
 
 The classic Flappy Bird but Christmas Themed!
 
-<img width="957" height="1034" alt="Screenshot from 2026-12-26 20-49-06" src="https://github.com/user-attachments/assets/77e10142-a58f-4e47-92b3-4a0834990ccc" />
+<img width="957" height="1034" alt="Screenshot from 2026-12-26 20-49-06" src="https://github.com/user-attachments/assets/7b11c55a-92f9-494c-83db-bd8dde9f2c37" />
 
 ## How to run it
 
