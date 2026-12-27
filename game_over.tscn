@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b81w0xi82xwhe"]
+
+[ext_resource type="Script" uid="uid://0rl1eaynkrvk" path="res://game_over.gd" id="1_ccer4"]
+[ext_resource type="Texture2D" uid="uid://cjqx62103ctwt" path="res://restart.png" id="1_yxx3c"]
+
+[node name="GameOver" type="CanvasLayer" unique_id=2136531952]
+script = ExtResource("1_ccer4")
+
+[node name="RestartButton" type="Button" parent="." unique_id=1707275128]
+offset_left = 314.00003
+offset_top = 420.00006
+offset_right = 442.00003
+offset_bottom = 470.00006
+scale = Vector2(1.7, 1.7)
+icon = ExtResource("1_yxx3c")
+
+[connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]
